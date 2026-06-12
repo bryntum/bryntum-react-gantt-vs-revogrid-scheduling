@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+@import "@bryntum/gantt/fontawesome/css/fontawesome.css";
+@import "@bryntum/gantt/fontawesome/css/solid.css";
+@import "@bryntum/gantt/gantt.css";
+@import "@bryntum/gantt/svalbard-light.css";
+
+.b-widget {
+  font-family: "Poppins", sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+#harness {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid #ddd;
+  background: #fafafa;
+  font-size: 14px;
+}
+
+#harness select,
+#harness button {
+  font: inherit;
+  padding: 0.25rem 0.5rem;
+}
+
+#status {
+  color: #666;
+}
+
+#app {
+  flex: 1;
+  min-height: 0;
+}
