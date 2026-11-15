@@ -1,4 +1,4 @@
-import { Gantt, ProjectModel } from '@bryntum/gantt';
+import { Gantt, ProjectModel } from '@bryntum/gantt-enterprise';
 import './style.css';
 
 // All scenarios share the same working week: Mon–Fri, weekends non-working.
