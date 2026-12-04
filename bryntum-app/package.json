@@ -9,6 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@bryntum/core-enterprise": "^8.0.1",
     "@bryntum/gantt-enterprise": "^8.0.1",
     "@bryntum/scheduler-enterprise": "^8.0.1"
   },
