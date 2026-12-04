@@ -1,4 +1,6 @@
-import { Gantt, ProjectModel } from '@bryntum/gantt';
+import { Gantt, ProjectModel } from '@bryntum/gantt-enterprise';
+// Registers Scheduler widgets used on the Gantt, such as the undoredo toolbar widget.
+import '@bryntum/scheduler-enterprise';
 import './style.css';
 
 // All scenarios share the same working week: Mon–Fri, weekends non-working.
